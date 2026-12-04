@@ -41,7 +41,7 @@ service and a reachable `127.0.0.1:${HOST_PORT:9090}`.
   `route`, `service`, `plan`) plus its `skill:` entity.
 - `app.py` — the FastAPI application module.
 - `pixi.toml`, `pixi.lock` — the service's Python environment.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
