@@ -6,7 +6,7 @@ root plus its app and pixi environment.
 
 Canonical files:
 
-- `charly.yml` — the `testapi:` candy entity (description, `require`, `port`,
+- `charly.yml` — the `testapi:` candy entity (description, `require`, `provide`,
   `route`, `service`, `plan`) and its `skill:` entity.
 - `app.py` — the FastAPI application module (`GET /`, `GET /health`).
 - `pixi.toml`, `pixi.lock` — the service's Python environment.
@@ -48,7 +48,7 @@ Canonical files:
 - `app.py` is copied to the service working directory; keep its destination in
   step with the service `working_directory` and the `uvicorn app:app` target.
 - The `route:` host `testapi.localhost` and port 9090 are the service contract;
-  keep them in step with the `port:` list and the `http:` checks.
+  keep them in step with the `provide.endpoint` entry and the `http:` checks.
 - The `skill:` entity is the source for `/charly-infrastructure:testapi`; never
   edit the generated `SKILL.md` — regenerate it.
 
