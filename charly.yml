@@ -9,8 +9,9 @@ testapi:
             /health ({"healthy":true}). Every claim below is independently checked.
         require:
             - '@github.com/opencharly/layer-supervisord:v2026.271.1817'
-        port:
-            - 9090
+        provide:
+            endpoint:
+                port-9090: {port: 9090}
         route:
             host: testapi.localhost
             port: 9090

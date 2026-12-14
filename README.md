@@ -37,7 +37,7 @@ service and a reachable `127.0.0.1:${HOST_PORT:9090}`.
 
 ## Layout
 
-- `charly.yml` — the `testapi:` candy entity (description, `require`, `port`,
+- `charly.yml` — the `testapi:` candy entity (description, `require`, `provide`,
   `route`, `service`, `plan`) plus its `skill:` entity.
 - `app.py` — the FastAPI application module.
 - `pixi.toml`, `pixi.lock` — the service's Python environment.
